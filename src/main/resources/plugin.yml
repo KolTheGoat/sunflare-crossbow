@@ -1,0 +1,15 @@
+name: SunflareCrossbow
+version: ${version}
+main: com.modforge.sunflare.SunflareCrossbowPlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable crossbow with solar burst shots and explosive reload effects.
+commands:
+  sunflarecrossbow:
+    description: Gives the player Sunflare Crossbow.
+    usage: /sunflarecrossbow
+    permission: sunflarecrossbow.give
+permissions:
+  sunflarecrossbow.give:
+    description: Allows giving Sunflare Crossbow.
+    default: op
